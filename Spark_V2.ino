@@ -1,10 +1,11 @@
 #include <ESP8266WiFi.h>
 #include <PubSubClient.h>
 #include <ArduinoJson.h>
+#include "secrets.h" // copy secrets.example.h to secrets.h and fill it in
 
 // WiFi Configuration
-const char* ssid = "REMOVED";
-const char* password = "REMOVED";
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 // MQTT Configuration
 const char* mqtt_server = "RASPBERRY_PI_IP";

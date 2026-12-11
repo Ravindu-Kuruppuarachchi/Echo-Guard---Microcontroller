@@ -1,10 +1,11 @@
 #include <ESP8266WiFi.h>
 #include <WiFiUdp.h>
 #include <math.h>
+#include "secrets.h" // copy secrets.example.h to secrets.h and fill it in
 
 // Wi-Fi Settings
-const char* ssid = "REMOVED";
-const char* password = "REMOVED";
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 // Raspberry Pi IP and UDP Port
 const char* pi_ip = "192.168.57.191";  // Replace with your Pi's IP
